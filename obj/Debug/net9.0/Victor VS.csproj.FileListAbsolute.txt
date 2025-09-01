@@ -1,0 +1,28 @@
+C:\Users\LAB2-PC09\Desktop\Victor VS\bin\Debug\net9.0\Victor VS.exe
+C:\Users\LAB2-PC09\Desktop\Victor VS\bin\Debug\net9.0\Victor VS.deps.json
+C:\Users\LAB2-PC09\Desktop\Victor VS\bin\Debug\net9.0\Victor VS.runtimeconfig.json
+C:\Users\LAB2-PC09\Desktop\Victor VS\bin\Debug\net9.0\Victor VS.dll
+C:\Users\LAB2-PC09\Desktop\Victor VS\bin\Debug\net9.0\Victor VS.pdb
+C:\Users\LAB2-PC09\Desktop\Victor VS\obj\Debug\net9.0\Victor VS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LAB2-PC09\Desktop\Victor VS\obj\Debug\net9.0\Victor VS.AssemblyInfoInputs.cache
+C:\Users\LAB2-PC09\Desktop\Victor VS\obj\Debug\net9.0\Victor VS.AssemblyInfo.cs
+C:\Users\LAB2-PC09\Desktop\Victor VS\obj\Debug\net9.0\Victor VS.csproj.CoreCompileInputs.cache
+C:\Users\LAB2-PC09\Desktop\Victor VS\obj\Debug\net9.0\Victor VS.dll
+C:\Users\LAB2-PC09\Desktop\Victor VS\obj\Debug\net9.0\refint\Victor VS.dll
+C:\Users\LAB2-PC09\Desktop\Victor VS\obj\Debug\net9.0\Victor VS.pdb
+C:\Users\LAB2-PC09\Desktop\Victor VS\obj\Debug\net9.0\Victor VS.genruntimeconfig.cache
+C:\Users\LAB2-PC09\Desktop\Victor VS\obj\Debug\net9.0\ref\Victor VS.dll
+c:\Users\LAB2-PC09\Desktop\VictorVS\bin\Debug\net9.0\Victor VS.exe
+C:\Users\LAB2-PC09\Desktop\VictorVS\bin\Debug\net9.0\Victor VS.deps.json
+C:\Users\LAB2-PC09\Desktop\VictorVS\bin\Debug\net9.0\Victor VS.runtimeconfig.json
+c:\Users\LAB2-PC09\Desktop\VictorVS\bin\Debug\net9.0\Victor VS.dll
+c:\Users\LAB2-PC09\Desktop\VictorVS\bin\Debug\net9.0\Victor VS.pdb
+c:\Users\LAB2-PC09\Desktop\VictorVS\obj\Debug\net9.0\Victor VS.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\LAB2-PC09\Desktop\VictorVS\obj\Debug\net9.0\Victor VS.AssemblyInfoInputs.cache
+c:\Users\LAB2-PC09\Desktop\VictorVS\obj\Debug\net9.0\Victor VS.AssemblyInfo.cs
+c:\Users\LAB2-PC09\Desktop\VictorVS\obj\Debug\net9.0\Victor VS.csproj.CoreCompileInputs.cache
+c:\Users\LAB2-PC09\Desktop\VictorVS\obj\Debug\net9.0\Victor VS.dll
+c:\Users\LAB2-PC09\Desktop\VictorVS\obj\Debug\net9.0\refint\Victor VS.dll
+c:\Users\LAB2-PC09\Desktop\VictorVS\obj\Debug\net9.0\Victor VS.pdb
+C:\Users\LAB2-PC09\Desktop\VictorVS\obj\Debug\net9.0\Victor VS.genruntimeconfig.cache
+C:\Users\LAB2-PC09\Desktop\VictorVS\obj\Debug\net9.0\ref\Victor VS.dll
